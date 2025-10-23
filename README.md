@@ -8,6 +8,17 @@
 2. **Модули:**
     - opencv-python
     - pyside6
+    - ultralytics
+
+## Установка
+```bash
+git clone https://github.com/n1ghtmare-dev/hackathon-indigo
+cd hackathon-indigo
+```
+Зависимости
+```bash
+poetry install
+```
 
 ## Запуск
 
