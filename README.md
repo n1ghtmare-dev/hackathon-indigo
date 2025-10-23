@@ -1,5 +1,7 @@
 # Indigo Detector
 
+<img width="794" height="520" alt="ind" src="https://github.com/user-attachments/assets/f7c37026-7cc1-4c0e-89a9-0a54f56de756" />
+
 ## Описание
 Программа с графическим интерфейсом, которая позволяет выборочно анализировать изображения
 
